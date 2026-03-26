@@ -1,1 +1,0 @@
-# panpukha_homework_1
